@@ -15,6 +15,14 @@ a{color:inherit}
 .brand{text-decoration:none;font-size:28px;font-weight:800;letter-spacing:-.075em}
 .brand span{color:var(--accent)}
 .text-button{padding:5px 0;border:0;background:none;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#bdbdbd;font-size:14px}
+.arrow-icon{display:inline-block;position:relative;width:.72em;height:.72em;vertical-align:baseline}
+.arrow-icon::before,.arrow-icon::after{content:"";position:absolute}
+.arrow-up-right::before{width:.86em;top:0;right:0;border-top:1px solid;transform:rotate(-45deg);transform-origin:right center}
+.arrow-up-right::after{top:0;right:0;width:.36em;height:.36em;border-top:1px solid;border-right:1px solid}
+.arrow-horizontal{width:1em;background:linear-gradient(currentColor,currentColor) center / calc(100% - 3px) 1px no-repeat}
+.arrow-horizontal::before,.arrow-horizontal::after{width:.28em;height:.28em;top:50%;border-top:1px solid;border-right:1px solid}
+.arrow-horizontal::before{left:1px;transform:translateY(-50%) rotate(-135deg)}
+.arrow-horizontal::after{right:1px;transform:translateY(-50%) rotate(45deg)}
 .layout{
   display:grid;
   grid-template-columns:minmax(0,1fr) minmax(0,1.52fr) minmax(0,1fr);
@@ -78,7 +86,7 @@ figcaption .preview-toggle{margin-left:0;color:var(--accent-dark);text-decoratio
 .lot-number,.lot-price{font-variant-numeric:tabular-nums}
 .lot-number{color:var(--accent);font-size:11px}
 .lot-price{white-space:nowrap;font-weight:650;letter-spacing:-.025em}
-.lot [aria-hidden]{text-align:right;color:var(--quiet)}
+.lot [aria-hidden]{justify-self:end;color:var(--quiet)}
 .lot:hover [aria-hidden],.lot.active [aria-hidden]{color:inherit}
 #stickers{scroll-margin-top:24px}
 .footer{border-top:1px solid var(--line);min-height:64px;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--quiet)}

@@ -43,7 +43,7 @@ lots.forEach((lot, index) => {
   button.className = 'lot';
   button.id = 'row-' + index;
   button.innerHTML = '<span class="lot-number">' + formatNumber(index) + '</span><span>' + lot.name +
-    '</span><span class="lot-price">' + formatMoney.format(lot.price) + ' ₽</span><span aria-hidden="true">↗</span>';
+    '</span><span class="lot-price">' + formatMoney.format(lot.price) + ' ₽</span><span class="arrow-icon arrow-up-right" aria-hidden="true"></span>';
   row.append(button);
   get(lot.sticker ? 'sticker-lots' : 'extras').append(row);
   linkLot(button, index);
