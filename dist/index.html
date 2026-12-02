@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Четыре места под ваше имя, рисунок или логотип на чехле моего серебристого iPhone 17 Pro Max.">
+  <title>Вика на связи</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="./">Вика на связи<span>.</span></a>
+    <button class="text-button" type="button" id="about">Как это работает ↗</button>
+  </header>
+  <main class="wrap layout">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Ваш стикер<br> на моём айфоне</h1>
+      <p class="project-credit">Проект Виктории Андрияновой</p>
+      <p class="lead">На чехле моего серебристого айфона есть четыре места для стикеров. Пришлите своё имя, рисунок или логотип — я напечатаю наклейку и буду носить её на телефоне.</p>
+      <a class="primary hero-link" href="#stickers">Выбрать место</a>
+    </section>
+    <figure class="viewer">
+      <div class="stage" id="stage" tabindex="0" aria-label="Серебристый телефон. Стрелки поворачивают модель, клавиша Home возвращает исходный ракурс.">
+        <img class="poster" id="poster" src="./phone.webp" alt="">
+        <div class="pins" id="pins" role="group" aria-label="Стикеры, попсокет и брендовый брелок на чехле"></div>
+      </div>
+      <figcaption>
+        <div class="view-controls" id="view-controls" role="group" aria-label="Вид телефона" hidden>
+          <button type="button" id="lot-view" aria-pressed="true">Лоты</button>
+          <button type="button" id="example-view" aria-pressed="false">Пример</button>
+        </div>
+        <div class="viewer-hint"><span aria-hidden="true">↔</span> <span id="hint">Потяните, чтобы повернуть</span><button type="button" id="reset" class="text-button" hidden>Сбросить ракурс</button></div>
+        <button type="button" class="text-button preview-toggle" id="preview-toggle" aria-expanded="false" aria-controls="name-preview" hidden>Попробовать свой текст</button>
+        <div class="name-preview" id="name-preview" hidden>
+          <input id="preview-name" aria-label="Текст на стикере" type="text" maxlength="18" placeholder="Ваше имя" autocomplete="off">
+          <button type="button" class="text-button" id="preview-order">Занять место ↗</button>
+        </div>
+      </figcaption>
+    </figure>
+    <section class="lots" aria-labelledby="stickers">
+      <h2 id="stickers" tabindex="-1">Места на айфоне</h2>
+      <div class="lots-header"><h3 id="sticker-lots-title">Стикеры</h3></div>
+      <ol id="sticker-lots" aria-labelledby="sticker-lots-title"></ol>
+      <div class="lots-header"><h3 id="extras-title">Аксессуары</h3></div>
+      <ol id="extras" start="5" aria-labelledby="extras-title"></ol>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>Проект Виктории Андрияновой</span>
+    <nav class="document-links" aria-label="Документы проекта">
+      <a href="./documents.html#rules">Условия размещения</a>
+      <a href="./documents.html#offer">Договор и оплата</a>
+      <a href="./documents.html#privacy">Политика обработки данных</a>
+    </nav>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <div class="dialog-inner">
+      <button type="button" class="close" aria-label="Закрыть">×</button>
+      <p class="dialog-eyebrow" id="dialog-eyebrow"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <section id="order" aria-label="Оформление заявки" hidden>
+        <p class="order-price" id="order-price"></p>
+        <p class="fine-print">Оплата по ссылке после согласования макета и срока размещения.</p>
+        <a class="primary hero-link" id="telegram-order" target="_blank" rel="noopener noreferrer" hidden>Занять место в Telegram</a>
+        <div id="order-preview" hidden>
+          <p class="fine-print">Заявки откроются, когда появится контакт в Telegram.</p>
+          <label>Черновик сообщения<textarea id="order-message" rows="4" readonly></textarea></label>
+        </div>
+        <a class="fine-print order-rules" href="./documents.html#offer">Договор и оплата</a>
+      </section>
+    </div>
+  </dialog>
+</body>
+</html>
