@@ -17,8 +17,8 @@
     <section class="intro" aria-labelledby="title">
       <h1 id="title">Ваш стикер<br> на моём айфоне</h1>
       <p class="project-credit">Проект Виктории Андрияновой</p>
-      <p class="lead">На чехле моего серебристого айфона есть четыре места для стикеров. Пришлите своё имя, рисунок или логотип — я напечатаю наклейку и буду носить её на телефоне.</p>
-      <a class="primary hero-link" href="#stickers">Выбрать место</a>
+      <p class="lead">Четыре места на чехле моего серебристого айфона. Выберите своё, пришлите имя, рисунок или логотип — я напечатаю стикер и буду носить его на телефоне.</p>
+      <a class="primary hero-link" id="choose-place" href="#stickers">Выбрать место</a>
     </section>
     <figure class="viewer">
       <div class="stage" id="stage" tabindex="0" aria-label="Серебристый телефон. Стрелки поворачивают модель, клавиша Home возвращает исходный ракурс.">
@@ -27,8 +27,8 @@
       </div>
       <figcaption>
         <div class="view-controls" id="view-controls" role="group" aria-label="Вид телефона" hidden>
-          <button type="button" id="lot-view" aria-pressed="true">Лоты</button>
-          <button type="button" id="example-view" aria-pressed="false">Пример</button>
+          <button type="button" id="lot-view" aria-pressed="false">Лоты</button>
+          <button type="button" id="example-view" aria-pressed="true">Пример</button>
         </div>
         <div class="viewer-hint"><span class="arrow-icon arrow-horizontal" aria-hidden="true"></span> <span id="hint">Потяните, чтобы повернуть</span><button type="button" id="reset" class="text-button" hidden>Сбросить ракурс</button></div>
         <button type="button" class="text-button preview-toggle" id="preview-toggle" aria-expanded="false" aria-controls="name-preview" hidden>Попробовать свой текст</button>
@@ -40,6 +40,7 @@
     </figure>
     <section class="lots" aria-labelledby="stickers">
       <h2 id="stickers" tabindex="-1">Места на айфоне</h2>
+      <p class="lot-status">Заявки открыты</p>
       <div class="lots-header"><h3 id="sticker-lots-title">Стикеры</h3></div>
       <ol id="sticker-lots" aria-labelledby="sticker-lots-title"></ol>
       <div class="lots-header"><h3 id="extras-title">Аксессуары</h3></div>

@@ -146,6 +146,7 @@ import('./phone.js')
 
     lotView.addEventListener('click', () => switchView(false));
     exampleView.addEventListener('click', () => switchView(true));
+    get('choose-place').addEventListener('click', () => switchView(false));
     previewToggle.addEventListener('click', () => {
       if (!preview.hidden) {
         closePreview();
@@ -165,6 +166,7 @@ import('./phone.js')
     });
     name.addEventListener('input', updateName);
     get('preview-order').addEventListener('click', (event) => openLot(activeSpot, event.currentTarget));
+    setExample(true);
     get('view-controls').hidden = false;
     previewToggle.hidden = false;
   })

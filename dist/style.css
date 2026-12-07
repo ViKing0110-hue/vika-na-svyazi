@@ -62,7 +62,9 @@ figcaption .preview-toggle{margin-left:0;color:var(--accent-dark);text-decoratio
 .view-controls button{border:0;border-radius:4px;background:transparent;padding:8px 13px;font-size:13px}
 .view-controls button[aria-pressed="true"]{background-color:var(--accent);background-image:var(--button-gradient);color:#fff}
 .lots{grid-area:lots;width:100%;max-width:360px;justify-self:end}
-.lots h2{font-size:clamp(25px,2.45vw,38px);letter-spacing:-.06em;line-height:1;margin:0 0 21px;font-weight:650}
+.lots h2{font-size:clamp(25px,2.45vw,38px);letter-spacing:-.06em;line-height:1;margin:0 0 10px;font-weight:650}
+.lot-status{display:flex;align-items:center;gap:7px;margin:0 0 16px;color:var(--accent-dark);font-size:13px;font-weight:650}
+.lot-status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .lots-header{padding:9px 0 2px;border-top:1px solid currentColor}
 .lots ol + .lots-header{margin-top:14px}
 .lots-header h3{font-size:13px;margin:0;font-weight:400;color:var(--quiet)}
